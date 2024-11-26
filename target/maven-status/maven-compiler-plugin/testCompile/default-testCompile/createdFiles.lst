@@ -1,0 +1,9 @@
+com\internetbanking\testcases\tc_AddCustomerTest_003.class
+com\internetbanking\utilities\ExcelUtil.class
+com\internetbanking\pageObjects\LoginPage.class
+com\internetbanking\testcases\tc_LoginTest_001.class
+com\internetbanking\utilities\Reporting.class
+com\internetbanking\pageObjects\AddCustomerPage.class
+com\internetbanking\utilities\ReadConfig.class
+com\internetbanking\testBase\BaseClass.class
+com\internetbanking\testcases\tc_LoginDDT_002.class
