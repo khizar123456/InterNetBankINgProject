@@ -1,8 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 7, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 73.38 s <<< FAILURE! -- in TestSuite
-com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[mngr5906, hYqYt](2) -- Time elapsed: 6.012 s <<< FAILURE!
+Tests run: 7, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 65.78 s <<< FAILURE! -- in TestSuite
+com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[mngr5906, hYqYt](2) -- Time elapsed: 5.756 s <<< FAILURE!
 java.lang.AssertionError: expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
@@ -30,7 +30,7 @@ java.lang.AssertionError: expected [true] but found [false]
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1570)
 
-com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[mngr590664, hYqYtaq](3) -- Time elapsed: 5.482 s <<< FAILURE!
+com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[mngr590664, hYqYtaq](3) -- Time elapsed: 5.624 s <<< FAILURE!
 java.lang.AssertionError: expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
@@ -58,7 +58,7 @@ java.lang.AssertionError: expected [true] but found [false]
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1570)
 
-com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[mngr5906, hYqYt](4) -- Time elapsed: 5.421 s <<< FAILURE!
+com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[mngr5906, hYqYt](4) -- Time elapsed: 5.207 s <<< FAILURE!
 java.lang.AssertionError: expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
@@ -86,7 +86,7 @@ java.lang.AssertionError: expected [true] but found [false]
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1570)
 
-com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[null, null](5) -- Time elapsed: 0.036 s <<< FAILURE!
+com.internetbanking.testcases.tc_LoginDDT_002.loginDDt[null, null](5) -- Time elapsed: 0.053 s <<< FAILURE!
 java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
 	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
@@ -116,7 +116,7 @@ java.lang.IllegalArgumentException: Keys to send should be a not null CharSequen
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1570)
 
-com.internetbanking.testcases.tc_AddCustomerTest_003.addNewCust -- Time elapsed: 10.74 s <<< FAILURE!
+com.internetbanking.testcases.tc_AddCustomerTest_003.addNewCust -- Time elapsed: 9.179 s <<< FAILURE!
 java.lang.AssertionError: expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)

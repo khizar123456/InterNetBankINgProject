@@ -113,7 +113,7 @@
                       <br/>
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-crossbrowsing_Suite" title="com.internetbanking.testcases.tc_LoginDDT_002" class="method navigator-link" hash-for-method="loginDDt(mngr5906, hYqYt)">loginDDt(mngr5906, hYqYt)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-crossbrowsing_Suite" title="com.internetbanking.testcases.tc_LoginDDT_002" class="method navigator-link" hash-for-method="loginDDt(null, null)">loginDDt(null, null)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -123,7 +123,7 @@
                       <br/>
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-crossbrowsing_Suite" title="com.internetbanking.testcases.tc_LoginDDT_002" class="method navigator-link" hash-for-method="loginDDt(null, null)">loginDDt(null, null)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-crossbrowsing_Suite" title="com.internetbanking.testcases.tc_LoginDDT_002" class="method navigator-link" hash-for-method="loginDDt(mngr5906, hYqYt)">loginDDt(mngr5906, hYqYt)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-crossbrowsing_Suite -->
@@ -182,18 +182,22 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="loginDDt(mngr5906, hYqYt)">
-                  </a> <!-- loginDDt(mngr5906, hYqYt) -->
+                  <a name="loginDDt(null, null)">
+                  </a> <!-- loginDDt(null, null) -->
                   <span class="method-name">loginDDt</span>
-                  <span class="parameters">(mngr5906,hYqYt)</span>
-                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
-	at com.internetbanking.testcases.tc_LoginDDT_002.loginDDt(tc_LoginDDT_002.java:29)
+                  <span class="parameters">(null,null)</span>
+                  <div class="stack-trace">java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.sendKeys(Unknown Source)
+	at com.internetbanking.pageObjects.LoginPage.setusername(LoginPage.java:33)
+	at com.internetbanking.testcases.tc_LoginDDT_002.loginDDt(tc_LoginDDT_002.java:20)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1570)
-... Removed 19 stack frames
+... Removed 17 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
@@ -216,22 +220,18 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="loginDDt(null, null)">
-                  </a> <!-- loginDDt(null, null) -->
+                  <a name="loginDDt(mngr5906, hYqYt)">
+                  </a> <!-- loginDDt(mngr5906, hYqYt) -->
                   <span class="method-name">loginDDt</span>
-                  <span class="parameters">(null,null)</span>
-                  <div class="stack-trace">java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:96)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy16.sendKeys(Unknown Source)
-	at com.internetbanking.pageObjects.LoginPage.setusername(LoginPage.java:33)
-	at com.internetbanking.testcases.tc_LoginDDT_002.loginDDt(tc_LoginDDT_002.java:20)
+                  <span class="parameters">(mngr5906,hYqYt)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at com.internetbanking.testcases.tc_LoginDDT_002.loginDDt(tc_LoginDDT_002.java:29)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
 	at java.base/java.lang.Thread.run(Thread.java:1570)
-... Removed 17 stack frames
+... Removed 19 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
@@ -352,33 +352,33 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(7);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'addNewCust')
-data.setCell(0, 2, 'com.internetbanking.testcases.tc_AddCustomerTest_003')
-data.setCell(0, 3, 10734);
+data.setCell(0, 1, 'loginDDt')
+data.setCell(0, 2, 'com.internetbanking.testcases.tc_LoginDDT_002')
+data.setCell(0, 3, 9616);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'loginDDt')
-data.setCell(1, 2, 'com.internetbanking.testcases.tc_LoginDDT_002')
-data.setCell(1, 3, 9876);
+data.setCell(1, 1, 'addNewCust')
+data.setCell(1, 2, 'com.internetbanking.testcases.tc_AddCustomerTest_003')
+data.setCell(1, 3, 9169);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'loginDDt')
 data.setCell(2, 2, 'com.internetbanking.testcases.tc_LoginDDT_002')
-data.setCell(2, 3, 5995);
+data.setCell(2, 3, 5730);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'loginDDt')
 data.setCell(3, 2, 'com.internetbanking.testcases.tc_LoginDDT_002')
-data.setCell(3, 3, 5485);
+data.setCell(3, 3, 5623);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'loginDDt')
 data.setCell(4, 2, 'com.internetbanking.testcases.tc_LoginDDT_002')
-data.setCell(4, 3, 5429);
+data.setCell(4, 3, 5203);
 data.setCell(5, 0, 5)
 data.setCell(5, 1, 'logintest')
 data.setCell(5, 2, 'com.internetbanking.testcases.tc_LoginTest_001')
-data.setCell(5, 3, 2268);
+data.setCell(5, 3, 2146);
 data.setCell(6, 0, 6)
 data.setCell(6, 1, 'loginDDt')
 data.setCell(6, 2, 'com.internetbanking.testcases.tc_LoginDDT_002')
-data.setCell(6, 3, 31);
+data.setCell(6, 3, 49);
 window.suiteTableData['crossbrowsing_Suite']= { tableData: data, tableDiv: 'times-div-crossbrowsing_Suite'}
 return data;
 }
@@ -416,67 +416,67 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">logintest</span>
-                <span class="method-start">6079 ms</span>
+                <span class="method-start">8758 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">8388 ms</span>
+                <span class="method-start">10957 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.internetbanking.testcases.tc_LoginDDT_002</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup(chrome)</span>
-                <span class="method-start">8762 ms</span>
+                <span class="method-start">11410 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">loginDDt(mngr590662, hYqYtaq)</span>
-                <span class="method-start">15798 ms</span>
+                <span class="method-start">19482 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">loginDDt(mngr5906, hYqYt)</span>
-                <span class="method-start">25682 ms</span>
+                <span class="method-start">29106 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">loginDDt(mngr590664, hYqYtaq)</span>
-                <span class="method-start">31695 ms</span>
+                <span class="method-start">34860 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">loginDDt(mngr5906, hYqYt)</span>
-                <span class="method-start">37180 ms</span>
+                <span class="method-start">40490 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">loginDDt(null, null)</span>
-                <span class="method-start">42609 ms</span>
+                <span class="method-start">45699 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">42645 ms</span>
+                <span class="method-start">45753 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.internetbanking.testcases.tc_AddCustomerTest_003</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup(chrome)</span>
-                <span class="method-start">43003 ms</span>
+                <span class="method-start">46023 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">addNewCust</span>
-                <span class="method-start">58183 ms</span>
+                <span class="method-start">50814 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">68920 ms</span>
+                <span class="method-start">59989 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

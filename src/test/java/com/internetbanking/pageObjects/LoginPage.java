@@ -5,13 +5,10 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-public class LoginPage {
-	WebDriver ldriver;
+public class LoginPage extends BasePage {
 
-	public LoginPage(WebDriver rdriver) {
-		ldriver = rdriver;
-
-		PageFactory.initElements(rdriver, this);
+	public LoginPage(WebDriver driver) {
+		super(driver);
 
 	}
 
@@ -19,13 +16,13 @@ public class LoginPage {
 	@FindBy(name = "uid")
 	WebElement txtusername;
 
-	@FindBy(xpath="//input[@name=\"password\"]")
+	@FindBy(xpath = "//input[@name=\"password\"]")
 	WebElement txtpassword;
 
 	@FindBy(name = "btnLogin")
 	WebElement btnLogin;
-	
-	@FindBy(xpath="//a[text()='Log out']")
+
+	@FindBy(xpath = "//a[text()='Log out']")
 	WebElement logout;
 
 	// action method
@@ -41,8 +38,7 @@ public class LoginPage {
 		btnLogin.click();
 	}
 
-	public void logout()
-	{
+	public void logout() {
 		logout.click();
 	}
 }

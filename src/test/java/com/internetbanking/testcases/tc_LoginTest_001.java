@@ -27,8 +27,10 @@ public class tc_LoginTest_001 extends BaseClass {
 
 		login.setbutton();
 		
-
-		if (driver.getTitle().equals("GTPL Bank Manager HomePage")) {
+System.out.println(driver.getTitle());
+		if (driver.getTitle().equals("GTPL Bank Manager HomePage"))
+	{
+		
 			System.out.println("Test Passed!!!");
 			Assert.assertTrue(true);
 			//log.info("Test passs");

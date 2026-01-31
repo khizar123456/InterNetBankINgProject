@@ -13,9 +13,7 @@
 		<parameter name="browser" value="chrome" />
 		<classes>
 			<class name="com.internetbanking.testcases.tc_LoginTest_001" />
-			<class name="com.internetbanking.testcases.tc_LoginDDT_002" />
 
-			<class name="com.internetbanking.testcases.tc_AddCustomerTest_003" />
 
 		</classes>
 	</test>

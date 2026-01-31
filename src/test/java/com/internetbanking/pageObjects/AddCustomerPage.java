@@ -2,18 +2,18 @@ package com.internetbanking.pageObjects;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.CacheLookup;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-public class AddCustomerPage {
-	WebDriver ldriver;
+public class AddCustomerPage extends BasePage {
 
-	public AddCustomerPage(WebDriver rdriver) {
-		ldriver = rdriver;
-		PageFactory.initElements(rdriver, this);
+	public AddCustomerPage(WebDriver driver) {
+		super(driver);
 	}
 
 	@FindBy(xpath = "//a[text()='New Customer']")
+	@CacheLookup
 	WebElement addcust;
 
 	@FindBy(xpath = "//input[@name=\"name\"]")
@@ -21,10 +21,9 @@ public class AddCustomerPage {
 
 	@FindBy(xpath = "//input[@name=\"rad1\"][1]")
 	WebElement radio;
-	
-	//textarea[@name="addr"]
-	
-	
+
+	// textarea[@name="addr"]
+
 	@FindBy(xpath = "//input[@name=\"rad1\"][1]")
 	WebElement area;
 
@@ -48,6 +47,7 @@ public class AddCustomerPage {
 
 	@FindBy(xpath = "//input[@value=\"Submit\"]")
 	WebElement submit;
+	
 
 	public void clickadd() {
 		addcust.click();
@@ -67,9 +67,8 @@ public class AddCustomerPage {
 		addob.sendKeys(dd);
 		addob.sendKeys(yy);
 	}
-	
-	public void area1(String ar)
-	{
+
+	public void area1(String ar) {
 		area.sendKeys(ar);
 	}
 

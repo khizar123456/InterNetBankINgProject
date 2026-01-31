@@ -13,7 +13,7 @@ public class ReadConfig {
 		File src = new File("./Configuration/config.properties");
 
 		try {
-
+			//Read the data frm file
 			FileInputStream fis = new FileInputStream(src); // read ,ode
 			pro = new Properties();
 			pro.load(fis);// load file run time

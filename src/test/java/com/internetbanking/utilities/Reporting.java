@@ -3,6 +3,7 @@ package com.internetbanking.utilities;
 
 import org.testng.ITestListener;
 
+
 import java.awt.Desktop;
 
 import java.io.File;
@@ -28,7 +29,7 @@ public class Reporting implements ITestListener {
 	public ExtentTest log;
 	public ExtentSparkReporter sparkReporter; // UI of the report
 	public ExtentReports extent; // populate common info on the report
-	public ExtentTest test;// creating test case entries in the report and update status of the test
+	public ExtentTest test;// 888creating test case entries in the report and update status of the test
 							// methods
 
 	String repName;
@@ -57,6 +58,7 @@ public class Reporting implements ITestListener {
 		extent.setSystemInfo("Sub Module", "Customers");
 		extent.setSystemInfo("User name", System.getProperty("user.name"));// current user runing test case name
 		extent.setSystemInfo("Environment", "QA");
+		extent.setAnalysisStrategy(null);
 
 		String os = testContext.getCurrentXmlTest().getParameter("os");
 		extent.setSystemInfo("Operating System", os);

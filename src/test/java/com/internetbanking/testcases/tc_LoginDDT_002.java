@@ -2,6 +2,7 @@ package com.internetbanking.testcases;
 
 import java.io.IOException;
 
+
 import org.openqa.selenium.Alert;
 import org.testng.Assert;
 import org.testng.annotations.DataProvider;
@@ -21,7 +22,7 @@ public class tc_LoginDDT_002 extends BaseClass {
 		lp.setpassword(pass);
 		lp.setbutton();
 
-		Thread.sleep(3000);
+		Thread.sleep(3000); 
 
 		if (isAlert() == true) {
 			driver.switchTo().alert().accept();
